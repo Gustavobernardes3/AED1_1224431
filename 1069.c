@@ -3,10 +3,10 @@
  * Autor: Gustavo Bernardes dos Santos
  * Linguagem: C
  * Link do problema: https://judge.beecrowd.com/pt/problems/view/1069
- * Data: 07/12/2026
+ * Data: 06/12/2026
  * Objetivo: Contar a quantidade de diamantes ("<>") extraídos de uma expressão usando pilha encadeada.
  * Dificuldade: Fácil / Média
- * Uso de IA: Utilizada para geração e revisão da estrutura do código.
+ * Uso de IA: Ajuda de logica
  */
 
 #include <stdio.h>
